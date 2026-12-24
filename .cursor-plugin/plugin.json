@@ -1,0 +1,26 @@
+{
+  "name": "citation-clarity",
+  "displayName": "Citation Clarity",
+  "version": "1.0.0",
+  "description": "Check whether AI crawlers can read your public website, see what blocks or hides your content, and get the one gap to fix first. Read-only: no login and no access to your website or CMS.",
+  "author": {
+    "name": "Citation Clarity",
+    "email": "hello@citationclarity.com",
+    "url": "https://citationclarity.com/"
+  },
+  "homepage": "https://citationclarity.com/",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "ai-search",
+    "ai-crawler",
+    "website-check",
+    "structured-data",
+    "llms.txt",
+    "robots.txt",
+    "b2b",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}
