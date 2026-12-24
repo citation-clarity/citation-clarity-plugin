@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "citation-clarity": {
+      "type": "http",
+      "url": "https://mcp.citationclarity.com/mcp"
+    }
+  }
+}
