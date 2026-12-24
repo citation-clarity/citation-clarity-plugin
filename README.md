@@ -4,6 +4,29 @@ Check whether AI crawlers can read your public website, see what blocks or hides
 
 The plugin contains one remote MCP server and one skill.
 
+## Benchmark Snapshot (Dec 2026)
+
+In December 2026, Citation Clarity ran two separate checks of technical AI search readiness signals. The first checked 30 purposefully selected B2B websites (19 B2B SaaS companies and 11 B2B agencies) on 22 December 2026. The second checked 15 well-known B2B SaaS homepages on 24 December 2026. The two samples are different, so their results are reported separately.
+
+<p align="center">
+  <img src="docs/assets/slide-01.png" width="300" alt="Cover: Blocking AI crawlers is rare. Unreadable pricing is not. 1 of 30 B2B websites blocked AI crawlers, 7 of 30 had no structured data, 14 of 30 showed no readable price.">
+  <img src="docs/assets/slide-06.png" width="300" alt="No readable price at /pricing: 10 of 11 agencies, 4 of 19 SaaS companies, 14 of 30 overall.">
+  <img src="docs/assets/slide-07.png" width="300" alt="llms.txt is optional and sits at step 6 of 7 in our free check, which lists readable pricing as step 7. 13 of 15 SaaS homepages served a real llms.txt, 16 of 30 B2B websites had none.">
+</p>
+
+| Finding | Result | Checked |
+|---|---|---|
+| Blocked AI crawlers in robots.txt | 1 of 30 B2B websites | 22 Dec 2026 |
+| No structured data (JSON-LD) on the homepage | 7 of 30 B2B websites | 22 Dec 2026 |
+| No readable price at /pricing | 14 of 30 B2B websites (10 of 11 agencies, 4 of 19 SaaS companies) | 22 Dec 2026 |
+| No llms.txt | 16 of 30 B2B websites | 22 Dec 2026 |
+| Allowed all five AI crawlers in robots.txt | 14 of 15 B2B SaaS homepages | 24 Dec 2026 |
+| Served a real llms.txt | 13 of 15 B2B SaaS homepages | 24 Dec 2026 |
+
+The order this check uses to pick the first gap to fix has seven steps: 1. Homepage reachable, AI crawlers not blocked. 2. No snippet blockers on key pages. 3. Real text in the raw HTML. 4. Structured data, then Organization schema. 5. No broken internal links, no pages over 3 clicks deep. 6. llms.txt present and served as plain text (optional). 7. Readable prices on the pricing page.
+
+Full benchmark: [B2B AI Search Readiness Benchmark 2026](https://citationclarity.com/b2b-ai-visibility-benchmark-2026.html).
+
 ## What it checks
 
 `check_site` reads public pages of one domain and reports:
