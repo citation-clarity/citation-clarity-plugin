@@ -85,6 +85,15 @@ It uses the Streamable HTTP transport and needs no authentication.
 }
 ```
 
+- **Claude Code:**
+
+```bash
+claude mcp add --transport http citation-clarity https://mcp.citationclarity.com/mcp
+```
+
+- **Claude (Claude.ai / Claude Desktop):** add `https://mcp.citationclarity.com/mcp` as a remote custom connector (no authentication required).
+- **OpenAI Codex / Windsurf / any Streamable HTTP MCP client:** configure a remote Streamable HTTP MCP server pointing to `https://mcp.citationclarity.com/mcp` (no API key or OAuth required).
+
 Then ask, for example: "Can AI crawlers read example.com?"
 
 ## Limits of use
